@@ -1,18 +1,18 @@
-# XFollower · X 粉丝管理与互关跟评
+# XFollower · 线索跟评
 
 [简体中文](README.md) · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md) · [Español (Latinoamérica)](README.es-419.md)
 
-**当前发行版：5.7.11 · Chrome / Edge MV3 · [GoodExts 产品页与每日领码](https://goodexts.com/zh/xfollower)**
+**当前发行版：5.18.8 · Chrome / Edge MV3 · [GoodExts 产品页与每日领码](https://goodexts.com/zh/xfollower)**
 
-XFollower 帮助你发现互关帖子、审查新增粉丝和关注关系、管理关注队列，并复盘帖子表现。互关候选通过标签搜索采集，不依赖个性化首页推荐。
+XFollower 通过搜索词和标签发现可互动的帖子，支持保存多套采集规则、AI 试审和相关性评分。开启自动入队后，达标的可评线索进入关注队列待审。
 
 本公开仓库提供安装包、四语说明、教程与 AI 接入 Skills；新版开发源码在独立私有仓库维护。当前安装包采用常规打包压缩，**不做 JavaScript 混淆**。请使用下方发行附件安装，仓库文件和 GitHub 自动生成的 Source code 压缩包不是新版扩展安装包。
 
 ## 下载与安装
 
-- [下载 XFollower-5.7.11.zip](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/XFollower-5.7.11.zip)
-- [SHA256SUMS.txt](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/SHA256SUMS.txt) · [5.7.11 发行说明](https://github.com/wangsen2020/x-each-follower/releases/tag/5.7.11) · [最新发行版](https://github.com/wangsen2020/x-each-follower/releases/latest)
-- SHA-256：`6b836af5980aa2ad149f6f29389bccb9a24972c464d9d0ec72615a1369c86901`
+- [下载 XFollower-5.18.8.zip](https://github.com/wangsen2020/x-each-follower/releases/download/5.18.8/XFollower-5.18.8.zip)
+- [SHA256SUMS.txt](https://github.com/wangsen2020/x-each-follower/releases/download/5.18.8/SHA256SUMS.txt) · [5.18.8 发行说明](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8) · [最新发行版](https://github.com/wangsen2020/x-each-follower/releases/latest)
+- SHA-256：`b3fec1c1b333a35d7ce6e0e9ad5a42e3e8abbe77b7ca57fb2e66e4b19c184084`
 - [Chrome 商店](https://chromewebstore.google.com/detail/dbokihddfeclflabcnjggminlkdfjfjf)：商店审核与 GitHub 发行独立进行，实际可安装版本以商店页面为准。
 
 1. 将 ZIP **完整解压到固定目录**，确认该目录直接包含 `manifest.json`。
@@ -21,9 +21,9 @@ XFollower 帮助你发现互关帖子、审查新增粉丝和关注关系、管�
 
 已有手动安装用户：在原加载目录替换文件，然后点击扩展卡片的“重新加载”；保留原目录，不删除扩展或清空数据。商店安装用户等待商店更新。升级沿用已有记录、配置、草稿和原任务凭据。
 
-## 从互关跟评开始的 5 步流程
+## 从线索跟评开始的 5 步流程
 
-1. **互关跟评**：默认打开此页。编辑采集标签、语言和时间间隔，开启采集；扩展会创建或复用通知常驻窗口，在专属标签页轮换搜索并切换“热门 / 最新”。
+1. **线索跟评** — 在设置中打开「采集规则配置」，设置搜索词、标签和 AI 审核提示词。启用一套规则后，采集轮换“热门 / 最新”搜索。
 2. **按需锚点提取**：原“互关追踪”已改名，功能和数据保留。需要更多候选时，再输入同领域账号，合并其关注与粉丝。
 3. **粉丝跟进与通知监控**：发现新增粉丝、核对待回关关系，补充候选资料。
 4. **关注队列**：统一审查各来源候选，执行前核验当前关系；按配置执行关注及可选互动。
@@ -38,7 +38,7 @@ XFollower 帮助你发现互关帖子、审查新增粉丝和关注关系、管�
 | 栏目 | 用途 |
 | --- | --- |
 | 首页 | 查看成果、执行情况和需要核实的事项 |
-| 互关跟评 | 搜索互关帖、判断意愿、按配置跟评与提取候选 |
+| 线索跟评 | 搜索帖子、试审、按相关性筛选候选 |
 | 锚点提取 | 从同领域账号的关注和粉丝中补充候选 |
 | 评论提取 | 从指定帖子的评论中采集用户，保留来源 |
 | 粉丝跟进 | 核对粉丝、关注与待回关关系 |
@@ -51,12 +51,11 @@ XFollower 帮助你发现互关帖子、审查新增粉丝和关注关系、管�
 
 既有来源优先级保留：待回关粉丝 200、互关帖评论用户 180、普通评论提取 90、锚点及互关帖作者候选 80。入队不等于立即关注，关注前仍按设置审查。
 
-## 5.7.11 的主要变化
+## XFollower 5.18.8
 
-- 互关跟评成为默认入口；锚点提取作为可选来源保留，五步引导与四语教程同步。
-- 互关跟评错误只在本栏目展示，侧栏红色图标可打开详情，不占用其他栏目顶部。
-- 通知使用 hash 精准定位并复用已打开的面板；直接打开关注队列也会加载数据。
-- 直接评论使用独立后台任务标签，完成后关闭；搜索页切换时的短暂 frame 失效有界恢复，保留已采集结果。
+XFollower 通过搜索词和标签发现可互动的帖子，支持保存多套采集规则、AI 试审和相关性评分。开启自动入队后，达标的可评线索进入关注队列待审。
+
+[XFollower 5.18.8](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8)
 
 ## 试用、每日码与 AI 接入
 
@@ -70,7 +69,7 @@ XFollower 帮助你发现互关帖子、审查新增粉丝和关注关系、管�
 ## 教程与支持
 
 - [四语官网](https://goodexts.com) · [中文产品页](https://goodexts.com/zh/xfollower) · [最新五步图文教程](https://goodexts.com/zh/blog/xfollower-growth-loop)
-- [问题反馈](https://github.com/wangsen2020/x-each-follower/issues) · [本版验收记录](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/RELEASE-ACCEPTANCE.md)
+- [问题反馈](https://github.com/wangsen2020/x-each-follower/issues) · [本版验收记录](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8)
 - 仓库中旧版 `docs/` 保留为历史资料；当前入口、版本和操作以本页、官网及扩展内教程为准。
 
 工作记录保存在浏览器中；按启用功能，请求可能发送至 X/Grok 或配置的服务，激活可能使用 X 账号标识。关注和发帖受 X 平台规则、登录、网络及接口限制影响。XFollower 与 X Corp. 无隶属关系。

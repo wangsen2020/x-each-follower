@@ -1,18 +1,18 @@
-# XFollower · Gestión de seguidores y respuestas mutuas en X
+# XFollower · Descubrimiento de oportunidades y gestión de seguidores en X
 
 [简体中文](README.md) · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md) · [Español (Latinoamérica)](README.es-419.md)
 
-**Versión actual: 5.7.11 · Chrome / Edge MV3 · [Producto y código diario](https://goodexts.com/es/xfollower)**
+**Versión actual: 5.18.8 · Chrome / Edge MV3 · [Producto y código diario](https://goodexts.com/es/xfollower)**
 
-XFollower ayuda a encontrar publicaciones de seguimiento mutuo, revisar seguidores y relaciones, administrar una cola de perfiles y analizar resultados. La búsqueda por hashtags permite descubrir candidatos sin depender del inicio personalizado.
+Encuentra publicaciones en X con palabras clave y hashtags. Guarda varias reglas de recopilación, prueba la revisión con IA y puntúa la relevancia. Si activas esta opción, las oportunidades aptas que alcancen el umbral pasan a la cola de seguimiento para revisión.
 
 Este repositorio público ofrece paquetes de instalación, documentación en cuatro idiomas, tutoriales y skills de integración con IA. El código actual se mantiene por separado en un repositorio privado. Los paquetes usan empaquetado y compresión normales, **sin ofuscación de JavaScript**. Instala el archivo de la versión indicado abajo; el repositorio y los archivos Source code generados por GitHub no son el paquete actual de la extensión.
 
 ## Descarga e instalación
 
-- [Descargar XFollower-5.7.11.zip](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/XFollower-5.7.11.zip)
-- [SHA256SUMS.txt](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/SHA256SUMS.txt) · [Notas de la versión](https://github.com/wangsen2020/x-each-follower/releases/tag/5.7.11) · [Versión más reciente](https://github.com/wangsen2020/x-each-follower/releases/latest)
-- SHA-256: `6b836af5980aa2ad149f6f29389bccb9a24972c464d9d0ec72615a1369c86901`
+- [Descargar XFollower-5.18.8.zip](https://github.com/wangsen2020/x-each-follower/releases/download/5.18.8/XFollower-5.18.8.zip)
+- [SHA256SUMS.txt](https://github.com/wangsen2020/x-each-follower/releases/download/5.18.8/SHA256SUMS.txt) · [Notas de la versión](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8) · [Versión más reciente](https://github.com/wangsen2020/x-each-follower/releases/latest)
+- SHA-256: `b3fec1c1b333a35d7ce6e0e9ad5a42e3e8abbe77b7ca57fb2e66e4b19c184084`
 - [Chrome Web Store](https://chromewebstore.google.com/detail/dbokihddfeclflabcnjggminlkdfjfjf): la revisión de la tienda es independiente de GitHub. Consulta la tienda para ver qué versión está disponible.
 
 1. **Extrae todo el ZIP en una carpeta permanente** que contenga `manifest.json` directamente.
@@ -23,7 +23,7 @@ Para actualizar una instalación manual, reemplaza los archivos en la carpeta or
 
 ## Flujo de cinco pasos
 
-1. **Respuestas mutuas** es la página inicial. Configura hashtags, idioma e intervalo y activa la recopilación. Una pestaña de búsqueda dedicada en la ventana de notificaciones, nueva o reutilizada, alterna hashtags y las búsquedas Top / Latest.
+1. **Descubrimiento de oportunidades** — Abre las reglas de recopilación en los ajustes para definir palabras clave, hashtags y el prompt de revisión con IA. Activa una regla para alternar entre los resultados destacados y recientes.
 2. **Extracción opcional desde un perfil de referencia** conserva la antigua página de seguimiento mutuo y sus registros. Usa un perfil de tu sector para añadir candidatos desde sus seguidores y cuentas seguidas.
 3. **Revisión de seguidores y notificaciones** permite detectar nuevos seguidores, comprobar relaciones y completar los perfiles.
 4. **Cola de perfiles** reúne candidatos de las fuentes habilitadas, aplica la revisión y verifica la relación actual antes de seguir o interactuar según los ajustes.
@@ -51,12 +51,11 @@ La recopilación no llama a la IA. Clasificación, respuestas y seguimiento tien
 
 Se conservan las prioridades: seguidores pendientes de devolución 200, comentaristas de publicaciones mutuas 180, extracción común de comentarios 90, candidatos por referencia y autores de publicaciones mutuas 80. Entrar a la cola no implica seguir de inmediato.
 
-## Cambios de 5.7.11
+## XFollower 5.18.8
 
-- Respuestas mutuas abre primero; la extracción por referencia sigue siendo opcional. El recorrido y los tutoriales siguen ese orden.
-- Los errores aparecen dentro de su módulo, accesibles mediante el indicador rojo lateral, sin una franja sobre las demás páginas.
-- Las rutas hash permiten que las notificaciones reutilicen el panel y abran la sección correcta. Los enlaces directos de la cola cargan sus datos.
-- Las respuestas directas usan pestañas de tarea en segundo plano que se cierran al terminar. La recuperación limitada de la página de búsqueda conserva los resultados guardados.
+Encuentra publicaciones en X con palabras clave y hashtags. Guarda varias reglas de recopilación, prueba la revisión con IA y puntúa la relevancia. Si activas esta opción, las oportunidades aptas que alcancen el umbral pasan a la cola de seguimiento para revisión.
+
+[XFollower 5.18.8](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8)
 
 ## Prueba, códigos diarios e IA
 
@@ -70,7 +69,7 @@ Usa X Grok integrado cuando esté disponible. Para motores locales, conecta [Age
 ## Guías y soporte
 
 - [Sitio oficial](https://goodexts.com/es) · [Producto](https://goodexts.com/es/xfollower) · [Guía actual de cinco pasos](https://goodexts.com/es/blog/xfollower-growth-loop)
-- [Reportar un problema](https://github.com/wangsen2020/x-each-follower/issues) · [Registro de validación](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/RELEASE-ACCEPTANCE.md)
+- [Reportar un problema](https://github.com/wangsen2020/x-each-follower/issues) · [Registro de validación](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8)
 - Los archivos antiguos de `docs/` son referencias históricas. Para el flujo actual, usa este README, el sitio y los tutoriales de la extensión.
 
 Los registros se guardan en el navegador. Las funciones activadas pueden enviar solicitudes a X/Grok o a un servicio configurado; la activación puede usar el identificador de tu cuenta X. Seguir y publicar dependen de las reglas de X, de la sesión, de la red y de los límites de la interfaz. XFollower es independiente de X Corp.

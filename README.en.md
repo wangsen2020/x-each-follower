@@ -1,18 +1,18 @@
-# XFollower · Follower management and mutual replies for X
+# XFollower · Lead discovery and follower management for X
 
 [简体中文](README.md) · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md) · [Español (Latinoamérica)](README.es-419.md)
 
-**Current release: 5.7.11 · Chrome / Edge MV3 · [Product page and daily code](https://goodexts.com/xfollower)**
+**Current release: 5.18.8 · Chrome / Edge MV3 · [Product page and daily code](https://goodexts.com/xfollower)**
 
-XFollower helps you find mutual-follow posts, review followers and relationships, manage a follow queue and learn from post performance. Hashtag searches discover candidates without relying on a personalized home feed.
+Discover X posts through keyword and hashtag searches. Save multiple collection rules, preview AI reviews and score relevance. When enabled, eligible leads that meet your threshold enter the follow queue for review.
 
 This public repository provides installable packages, four-language documentation, tutorials and AI integration skills. Current development source is maintained separately in a private repository. Release packages use normal bundling and compression, **without JavaScript obfuscation**. Install the release asset below; this repository and GitHub's generated Source code archives are not the current extension package.
 
 ## Download and install
 
-- [Download XFollower-5.7.11.zip](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/XFollower-5.7.11.zip)
-- [SHA256SUMS.txt](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/SHA256SUMS.txt) · [Release notes](https://github.com/wangsen2020/x-each-follower/releases/tag/5.7.11) · [Latest release](https://github.com/wangsen2020/x-each-follower/releases/latest)
-- SHA-256: `6b836af5980aa2ad149f6f29389bccb9a24972c464d9d0ec72615a1369c86901`
+- [Download XFollower-5.18.8.zip](https://github.com/wangsen2020/x-each-follower/releases/download/5.18.8/XFollower-5.18.8.zip)
+- [SHA256SUMS.txt](https://github.com/wangsen2020/x-each-follower/releases/download/5.18.8/SHA256SUMS.txt) · [Release notes](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8) · [Latest release](https://github.com/wangsen2020/x-each-follower/releases/latest)
+- SHA-256: `b3fec1c1b333a35d7ce6e0e9ad5a42e3e8abbe77b7ca57fb2e66e4b19c184084`
 - [Chrome Web Store](https://chromewebstore.google.com/detail/dbokihddfeclflabcnjggminlkdfjfjf): store review and GitHub releases run separately. Check the store page for the version currently available there.
 
 1. **Extract the whole ZIP into a permanent folder** containing `manifest.json` directly.
@@ -23,7 +23,7 @@ For a manual update, replace files in the original loaded folder and click Reloa
 
 ## The five-step workflow
 
-1. **Mutual replies** opens by default. Configure search hashtags, language and interval, then enable collection. A dedicated search tab in a new or reused notification window rotates hashtags and switches Top / Latest.
+1. **Lead discovery** — Open Collection rules in settings to configure search terms, hashtags and the AI review prompt. Activate one rule to rotate between Top and Latest search results.
 2. **Optional anchor extraction** retains the former mutual-tracking page and its data. Enter an account in your field when you need more candidates from its following and followers.
 3. **Follower review and notifications** identify new followers, inspect follow-back relationships and supplement profiles.
 4. **Follow queue** reviews candidates from the enabled sources and verifies their current relationship before following or optional interaction.
@@ -51,12 +51,11 @@ Collection does not call AI. Classification, replies and following have separate
 
 Existing source priorities remain: pending follow-back fans 200, mutual-post commenters 180, ordinary comment extraction 90, anchor candidates and mutual-post authors 80. Admission to the queue does not immediately follow an account.
 
-## What's changed in 5.7.11
+## XFollower 5.18.8
 
-- Mutual replies opens first; anchor extraction remains optional. The tour and localized tutorials follow this order.
-- Mutual-reply errors stay in their section. A red sidebar indicator opens details without a banner across unrelated pages.
-- Hash routes let notifications reuse an open panel and select the correct section. Direct follow-queue links load their data.
-- Direct replies use independent background task tabs that close afterward. Bounded recovery handles search frame replacement while retaining saved results.
+Discover X posts through keyword and hashtag searches. Save multiple collection rules, preview AI reviews and score relevance. When enabled, eligible leads that meet your threshold enter the follow queue for review.
+
+[XFollower 5.18.8](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8)
 
 ## Trial, daily codes and AI
 
@@ -70,7 +69,7 @@ Use built-in X Grok where available. For local engines, connect [AgentRelay](htt
 ## Guides and support
 
 - [Official website](https://goodexts.com) · [Product page](https://goodexts.com/xfollower) · [Current five-step guide](https://goodexts.com/blog/xfollower-growth-loop)
-- [Report an issue](https://github.com/wangsen2020/x-each-follower/issues) · [Release acceptance record](https://github.com/wangsen2020/x-each-follower/releases/download/5.7.11/RELEASE-ACCEPTANCE.md)
+- [Report an issue](https://github.com/wangsen2020/x-each-follower/issues) · [Release acceptance record](https://github.com/wangsen2020/x-each-follower/releases/tag/5.18.8)
 - Older files under `docs/` remain historical references. Use this README, the website and in-extension tutorials for the current workflow.
 
 Working records are stored in the browser. Enabled features may send requests to X/Grok or a configured service; activation may use your X account identifier. Following and posting depend on X rules, sign-in, network and interface limits. XFollower is independent of X Corp.
